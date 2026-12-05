@@ -55,8 +55,8 @@
 }
 
 .header__links-list-item::marker {
-  font-size: 22px; 
-  line-height: 0; 
+  font-size: 22px;
+  line-height: 0;
 }
 
 .header__links-list-item_no-bullit {
